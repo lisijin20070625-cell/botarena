@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — a replayable duel arena for autonomous bots</title>
+<meta name="description" content="Sealed-bid delivery-order duels between deterministic bots. Same seed, same duel, every time.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div>
+      <h1>BotArena</h1>
+      <p>Sealed-bid delivery duels · deterministic · replayable</p>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Screens">
+    <a href="#arena" data-screen="arena">Arena</a>
+    <a href="#replay" data-screen="replay">Replay</a>
+    <a href="#leaderboard" data-screen="leaderboard">Leaderboard</a>
+    <a href="#compare" data-screen="compare">Version compare</a>
+    <a href="#developer" data-screen="developer">Developer</a>
+  </nav>
+</header>
+<main id="app" class="app"></main>
+<footer class="foot">
+  30 orders · 24 capacity per leg · cost 3/unit · lowest valid bid wins · seat A breaks ties · seats swap for leg 2.
+  Runs fully offline from these files — no network, no build step.
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
